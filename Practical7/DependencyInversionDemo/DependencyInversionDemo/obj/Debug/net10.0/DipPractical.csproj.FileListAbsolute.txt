@@ -1,0 +1,14 @@
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\DipPractical.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\DipPractical.AssemblyInfoInputs.cache
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\DipPractical.AssemblyInfo.cs
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\DipPractical.csproj.CoreCompileInputs.cache
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\bin\Debug\net10.0\DipPractical.exe
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\bin\Debug\net10.0\DipPractical.deps.json
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\bin\Debug\net10.0\DipPractical.runtimeconfig.json
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\bin\Debug\net10.0\DipPractical.dll
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\bin\Debug\net10.0\DipPractical.pdb
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\DipPractical.dll
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\refint\DipPractical.dll
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\DipPractical.pdb
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\DipPractical.genruntimeconfig.cache
+C:\Users\vraj.patel\source\repos\DipPractical\DipPractical\obj\Debug\net10.0\ref\DipPractical.dll

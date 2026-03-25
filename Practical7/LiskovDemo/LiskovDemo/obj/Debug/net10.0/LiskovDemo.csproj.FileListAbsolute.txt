@@ -1,0 +1,14 @@
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\bin\Debug\net10.0\LiskovDemo.exe
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\bin\Debug\net10.0\LiskovDemo.deps.json
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\bin\Debug\net10.0\LiskovDemo.runtimeconfig.json
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\bin\Debug\net10.0\LiskovDemo.dll
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\bin\Debug\net10.0\LiskovDemo.pdb
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\LiskovDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\LiskovDemo.AssemblyInfoInputs.cache
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\LiskovDemo.AssemblyInfo.cs
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\LiskovDemo.csproj.CoreCompileInputs.cache
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\LiskovDemo.dll
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\refint\LiskovDemo.dll
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\LiskovDemo.pdb
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\LiskovDemo.genruntimeconfig.cache
+C:\Users\vraj.patel\source\repos\Practical7\LiskovDemo\LiskovDemo\obj\Debug\net10.0\ref\LiskovDemo.dll

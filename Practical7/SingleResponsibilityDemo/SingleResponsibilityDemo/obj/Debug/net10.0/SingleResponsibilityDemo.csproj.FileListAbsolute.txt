@@ -1,0 +1,14 @@
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\bin\Debug\net10.0\SingleResponsibilityDemo.exe
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\bin\Debug\net10.0\SingleResponsibilityDemo.deps.json
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\bin\Debug\net10.0\SingleResponsibilityDemo.runtimeconfig.json
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\bin\Debug\net10.0\SingleResponsibilityDemo.dll
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\bin\Debug\net10.0\SingleResponsibilityDemo.pdb
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\SingleResponsibilityDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\SingleResponsibilityDemo.AssemblyInfoInputs.cache
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\SingleResponsibilityDemo.AssemblyInfo.cs
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\SingleResponsibilityDemo.csproj.CoreCompileInputs.cache
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\SingleResponsibilityDemo.dll
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\refint\SingleResponsibilityDemo.dll
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\SingleResponsibilityDemo.pdb
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\SingleResponsibilityDemo.genruntimeconfig.cache
+C:\Users\vraj.patel\source\repos\Practical7\SingleResponsibilityDemo\SingleResponsibilityDemo\obj\Debug\net10.0\ref\SingleResponsibilityDemo.dll

@@ -1,0 +1,14 @@
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\bin\Debug\net10.0\ConsoleApplication.exe
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\bin\Debug\net10.0\ConsoleApplication.deps.json
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\bin\Debug\net10.0\ConsoleApplication.runtimeconfig.json
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\bin\Debug\net10.0\ConsoleApplication.dll
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\bin\Debug\net10.0\ConsoleApplication.pdb
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\ConsoleApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\ConsoleApplication.AssemblyInfoInputs.cache
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\ConsoleApplication.AssemblyInfo.cs
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\ConsoleApplication.csproj.CoreCompileInputs.cache
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\ConsoleApplication.dll
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\refint\ConsoleApplication.dll
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\ConsoleApplication.pdb
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\ConsoleApplication.genruntimeconfig.cache
+C:\Users\vraj.patel\source\repos\Practical2\ConsoleApplication\ConsoleApplication\obj\Debug\net10.0\ref\ConsoleApplication.dll

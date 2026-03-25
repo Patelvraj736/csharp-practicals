@@ -1,0 +1,14 @@
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\bin\Debug\net10.0\EventsDemo.exe
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\bin\Debug\net10.0\EventsDemo.deps.json
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\bin\Debug\net10.0\EventsDemo.runtimeconfig.json
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\bin\Debug\net10.0\EventsDemo.dll
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\bin\Debug\net10.0\EventsDemo.pdb
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\EventsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\EventsDemo.AssemblyInfoInputs.cache
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\EventsDemo.AssemblyInfo.cs
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\EventsDemo.csproj.CoreCompileInputs.cache
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\EventsDemo.dll
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\refint\EventsDemo.dll
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\EventsDemo.pdb
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\EventsDemo.genruntimeconfig.cache
+C:\Users\vraj.patel\source\repos\Practical6\EventsDemo\EventsDemo\obj\Debug\net10.0\ref\EventsDemo.dll
