@@ -7,8 +7,8 @@ namespace ConsoleApplication
         static void Main()
         {
 
-            CustomerAccount vraj = new CustomerAccount(9558682784, "Vraj");
-            vraj.BankName = "SBI";
+            CustomerAccount customer = new CustomerAccount(9558682784, "Vraj");
+            customer.BankName = "SBI";
 
             vraj.printInfo();
         }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EventsDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4bc66c6c861089c1a81867ce19924227185532b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("EventsDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EventsDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

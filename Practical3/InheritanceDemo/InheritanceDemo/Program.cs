@@ -7,8 +7,7 @@ namespace InheritanceDemo
         static void Main()
         {
             Team SimTeam = new Team("SimTeam");
-           
-            //calling printInfo method
+
             Console.WriteLine(SimTeam.printInfo());
         }
     }

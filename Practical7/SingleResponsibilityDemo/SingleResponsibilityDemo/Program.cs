@@ -8,14 +8,14 @@ namespace SingleResponsibilityDemo
     {
         static void Main()
         {
-            Student vraj = new Student
+            Student student = new Student
             {
                 Name = "vraj"
             };
-            vraj.CourseEnroll("Maths");
-            vraj.CourseEnroll("English");
-            vraj.AssignGrade("Maths", 50);
-            vraj.AssignGrade("English", 90);
+            student.CourseEnroll("Maths");
+            student.CourseEnroll("English");
+            student.AssignGrade("Maths", 50);
+            student.AssignGrade("English", 90);
 
             GpaCalculator gpa = new GpaCalculator();
             Transcript transcript = new Transcript(gpa);
