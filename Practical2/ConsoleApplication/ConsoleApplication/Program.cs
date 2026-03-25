@@ -10,7 +10,7 @@ namespace ConsoleApplication
             CustomerAccount customer = new CustomerAccount(9558682784, "Vraj");
             customer.BankName = "SBI";
 
-            vraj.printInfo();
+            customer.PrintInfo();
         }
     }
 

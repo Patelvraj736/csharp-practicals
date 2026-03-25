@@ -8,7 +8,7 @@ namespace InheritanceDemo
         {
             Team SimTeam = new Team("SimTeam");
 
-            Console.WriteLine(SimTeam.printInfo());
+            Console.WriteLine(SimTeam.PrintInfo());
         }
     }
 }

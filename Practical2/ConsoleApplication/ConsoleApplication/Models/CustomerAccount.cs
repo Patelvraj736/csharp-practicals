@@ -15,7 +15,7 @@
         /// <summary>
         /// printing customer details
         ///</summary>
-        public void printInfo()
+        public void PrintInfo()
         {
             Console.WriteLine($"CustomerName is {CustomerName} , having account in {BankName} with accountnumber {CustomerAccountNo}");
         }

@@ -10,7 +10,7 @@
         /// <summary>
         /// PrintInfo returns string by concating owner and teamname
         /// </summary>
-        public string printInfo()
+        public string PrintInfo()
         {
             return "Owner is : " + owner + " and Team name is : " + teamName;
         }
