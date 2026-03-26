@@ -1,15 +1,14 @@
 ﻿using DependencyInversionDemo.Services;
 using DependencyInversionDemo.Classes;
 
-namespace DependencyInversionDemo
+namespace DependencyInversionDemo;
+
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            CreditCard creditCard = new CreditCard();
-            PaymentProcess paymentProcess = new PaymentProcess(creditCard);
-            paymentProcess.ExecutePayment(500);
-        }
+        CreditCard creditCard = new CreditCard();
+        PaymentProcess paymentProcess = new PaymentProcess(creditCard);
+        paymentProcess.ExecutePayment(500);
     }
 }

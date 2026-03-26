@@ -1,14 +1,13 @@
-﻿namespace DebuggingApplication
+﻿namespace DebuggingApplication;
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
+        string? userResponse = Console.ReadLine();
+
+        if (Convert.ToBoolean(int.Parse(userResponse!)))
         {
-            string userResponse = Console.ReadLine();
-            if (Convert.ToBoolean(int.Parse(userResponse)))
-            {
-                Console.WriteLine("The entered value is integer");
-            }
+            Console.WriteLine("The entered value is integer");
         }
     }
 }

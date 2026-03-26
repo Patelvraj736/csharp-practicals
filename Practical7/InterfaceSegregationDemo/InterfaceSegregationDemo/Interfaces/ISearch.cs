@@ -1,11 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace InterfaceSegregationDemo.Interfaces;
 
-namespace InterfaceSegregationDemo.Interfaces
+public interface ISearch
 {
-    public interface ISearch
-    {
-        void Search(string bookId);
-    }
+    void Search(string bookId);
 }

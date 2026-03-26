@@ -1,25 +1,24 @@
 ﻿using LiskovDemo.AbstractClass;
 
-namespace LiskovDemo.AccountType
+namespace LiskovDemo.AccountType;
+
+public class FixedDeposit : Bank
 {
-    public class FixedDeposit : Bank
+    private bool termEnd = false;
+    public override void Withdraw(double amount)
     {
-        private bool termEnd = false;
-        public override void Withdraw(double amount)
+        if (!termEnd)
         {
-            if (!termEnd)
-            {
-                Console.WriteLine("cannot withdraw active deposit");
-            }
-            else if (balance >= amount)
-            {
-                balance -= amount;
-                Console.WriteLine($"Amount Withdrawed {amount} .Now Available Balance {balance}");
-            }
-            else
-            {
-                Console.WriteLine("insufficient balance");
-            }
+            Console.WriteLine("cannot withdraw active deposit");
+        }
+        else if (balance >= amount)
+        {
+            balance -= amount;
+            Console.WriteLine($"Amount Withdrawed {amount} .Now Available Balance {balance}");
+        }
+        else
+        {
+            Console.WriteLine("insufficient balance");
         }
     }
 }

@@ -1,10 +1,9 @@
-﻿namespace PolymorphismDemo.Models
+﻿namespace PolymorphismDemo.Models;
+
+public class Duck : Bird
 {
-    public class Duck : Bird
+    public override void Voice()
     {
-        public override void Voice()
-        {
-            Console.WriteLine("Quack Quack");
-        }
+        Console.WriteLine("Quack Quack");
     }
 }

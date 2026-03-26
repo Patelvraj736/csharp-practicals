@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\vraj.patel\\source\\repos\\Practical6\\EventsDemo\\EventsDemo\\EventsDemo.csproj": {}
+    "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical6\\EventsDemo\\EventsDemo\\EventsDemo.csproj": {}
   },
   "projects": {
-    "C:\\Users\\vraj.patel\\source\\repos\\Practical6\\EventsDemo\\EventsDemo\\EventsDemo.csproj": {
+    "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical6\\EventsDemo\\EventsDemo\\EventsDemo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\vraj.patel\\source\\repos\\Practical6\\EventsDemo\\EventsDemo\\EventsDemo.csproj",
+        "projectUniqueName": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical6\\EventsDemo\\EventsDemo\\EventsDemo.csproj",
         "projectName": "EventsDemo",
-        "projectPath": "C:\\Users\\vraj.patel\\source\\repos\\Practical6\\EventsDemo\\EventsDemo\\EventsDemo.csproj",
+        "projectPath": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical6\\EventsDemo\\EventsDemo\\EventsDemo.csproj",
         "packagesPath": "C:\\Users\\vraj.patel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\vraj.patel\\source\\repos\\Practical6\\EventsDemo\\EventsDemo\\obj\\",
+        "outputPath": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical6\\EventsDemo\\EventsDemo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

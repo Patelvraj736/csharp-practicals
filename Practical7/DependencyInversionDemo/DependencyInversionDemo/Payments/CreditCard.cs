@@ -1,14 +1,14 @@
 ﻿using DependencyInversionDemo.Interfaces;
-namespace DependencyInversionDemo.Classes
+
+namespace DependencyInversionDemo.Classes;
+
+public class CreditCard : IPayment
 {
-    public class CreditCard : IPayment
+    /// <summary>
+    /// Process Payment method
+    /// </summary>
+    public void ProcessPayment(decimal amount)
     {
-        /// <summary>
-        /// Process Payment method
-        /// </summary>
-        public void ProcessPayment(decimal amount)
-        {
-            Console.WriteLine($"Paid amount {amount} via credit card");
-        }
+        Console.WriteLine($"Paid amount {amount} via credit card");
     }
 }

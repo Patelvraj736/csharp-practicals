@@ -1,14 +1,12 @@
 ﻿using InheritanceDemo.Models;
 
-namespace InheritanceDemo
+namespace InheritanceDemo;
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            Team SimTeam = new Team("SimTeam");
+        Team SimTeam = new Team("SimTeam");
 
-            Console.WriteLine(SimTeam.PrintInfo());
-        }
+        Console.WriteLine(SimTeam.PrintInfo());
     }
 }

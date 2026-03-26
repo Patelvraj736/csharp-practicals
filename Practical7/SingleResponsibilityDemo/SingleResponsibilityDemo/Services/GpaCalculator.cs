@@ -1,15 +1,14 @@
 ﻿using SingleResponsibilityDemo.Models;
 
-namespace SingleResponsibilityDemo.Services
+namespace SingleResponsibilityDemo.Services;
+
+public class GpaCalculator
 {
-    public class GpaCalculator
+    /// <summary>
+    /// GPA calculator
+    /// </summary>
+    public double CalculateGpa(Student student)
     {
-        /// <summary>
-        /// GPA calculator
-        /// </summary>
-        public double CalculateGpa(Student student)
-        {
-            return student.CoursesAndGrades.Values.Average();
-        }
+        return student.CoursesAndGrades.Values.Average();
     }
 }

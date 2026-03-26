@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExceptionDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4bc66c6c861089c1a81867ce19924227185532b8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29cf1b60ec45b75e3838fe562622aa4ddf05dc80")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExceptionDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExceptionDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

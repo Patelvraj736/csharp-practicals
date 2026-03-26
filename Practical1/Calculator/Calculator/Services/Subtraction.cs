@@ -1,12 +1,15 @@
-﻿
+﻿namespace Calculator.Services;
 
-namespace Calculator.Services
+public class Subtraction
 {
-    public class Subtraction
+    /// <summary>
+    /// subtraction method
+    /// </summary>
+    /// <param name="num1"></param>
+    /// <param name="num2"></param>
+    /// <returns></returns>
+    public static double Subtract(double num1, double num2)
     {
-        public static double Subtract(double num1, double num2)
-        {
-            return num1 - num2;
-        }
+        return num1 - num2;
     }
 }

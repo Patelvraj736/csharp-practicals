@@ -1,0 +1,15 @@
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\bin\Debug\net10.0\DebuggingApplication.exe
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\bin\Debug\net10.0\DebuggingApplication.deps.json
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\bin\Debug\net10.0\DebuggingApplication.runtimeconfig.json
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\bin\Debug\net10.0\DebuggingApplication.dll
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\bin\Debug\net10.0\DebuggingApplication.pdb
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\DebuggingApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\DebuggingApplication.AssemblyInfoInputs.cache
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\DebuggingApplication.AssemblyInfo.cs
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\DebuggingApplication.csproj.CoreCompileInputs.cache
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\DebuggingApplication.sourcelink.json
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\DebuggingApplication.dll
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\refint\DebuggingApplication.dll
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\DebuggingApplication.pdb
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\DebuggingApplication.genruntimeconfig.cache
+C:\Users\vraj.patel\source\repos\Practicals\Practical1\DebuggingApplication\DebuggingApplication\obj\Debug\net10.0\ref\DebuggingApplication.dll

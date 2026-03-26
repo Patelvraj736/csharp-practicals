@@ -1,23 +1,22 @@
-﻿
-using OpenCloseDemo.Interfaces;
+﻿using OpenCloseDemo.Interfaces;
 
-namespace OpenCloseDemo.Services
+namespace OpenCloseDemo.Services;
+
+public class HandleDiscount
 {
-    public class HandleDiscount
+    private IDiscount discount;
+
+    public HandleDiscount(IDiscount discount)
     {
-        private IDiscount discount;
-        public HandleDiscount(IDiscount discount)
-        {
-            this.discount = discount;
-        }
-        /// <summary>
-        /// calculate discount
-        /// </summary>
-
-        public double CalculateDiscount(double price)
-        {
-            return discount.CalculateDiscount(price);
-        }
-
+        this.discount = discount;
     }
+
+    /// <summary>
+    /// calculate discount
+    /// </summary>
+    public double CalculateDiscount(double price)
+    {
+        return discount.CalculateDiscount(price);
+    }
+
 }

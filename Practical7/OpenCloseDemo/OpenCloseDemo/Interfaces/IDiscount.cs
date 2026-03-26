@@ -1,7 +1,6 @@
-﻿namespace OpenCloseDemo.Interfaces
+﻿namespace OpenCloseDemo.Interfaces;
+
+public interface IDiscount
 {
-    public interface IDiscount
-    {
-        double CalculateDiscount(double price);
-    }
+    double CalculateDiscount(double price);
 }

@@ -1,17 +1,15 @@
 ﻿using AbstractionDemo.Models;
 
-namespace AbstractionDemo
+namespace AbstractionDemo;
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            Laptop laptop = new Laptop();
-            laptop.Brand = "Asus";
-            laptop.Model = "VivoBook";
-            laptop.LaptopDetails();
-            //this will give error
-            laptop.MotherBoardInfo();
-        }
+        Laptop laptop = new Laptop();
+        laptop.Brand = "Asus";
+        laptop.Model = "VivoBook";
+        laptop.LaptopDetails();
+        //this will give error because it is private
+        //laptop.MotherBoardInfo();
     }
 }

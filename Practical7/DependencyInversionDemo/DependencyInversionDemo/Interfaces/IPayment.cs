@@ -1,8 +1,7 @@
 ﻿
-namespace DependencyInversionDemo.Interfaces
+namespace DependencyInversionDemo.Interfaces;
+
+public interface IPayment
 {
-    public interface IPayment
-    {
-        void ProcessPayment(decimal amount);
-    }
+    void ProcessPayment(decimal amount);
 }

@@ -1,17 +1,14 @@
 ﻿using OpenCloseDemo.Interfaces;
 
-namespace OpenCloseDemo.Discounts
+namespace OpenCloseDemo.Discounts;
+
+public class Premium : IDiscount
 {
-    public class Premium : IDiscount
+    /// <summary>
+    /// Premium discount
+    /// </summary>
+    public double CalculateDiscount(double price)
     {
-        /// <summary>
-        /// Premium discount
-        /// </summary>
-
-        public double CalculateDiscount(double price)
-        {
-            return price * 0.3;
-        }
+        return price * 0.3;
     }
-
 }

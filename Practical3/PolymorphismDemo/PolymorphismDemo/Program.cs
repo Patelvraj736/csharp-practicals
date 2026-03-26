@@ -1,15 +1,13 @@
 ﻿using PolymorphismDemo.Models;
 
-namespace PolymorphismDemo
+namespace PolymorphismDemo;
+public class Program
 {
-    public class Program
+    static void Main()
     {
-        static void Main()
-        {
-            Bird bird = new Bird();
-            Bird duck = new Duck();
-            bird.Voice();
-            duck.Voice();
-        }
+        Bird bird = new Bird();
+        Bird duck = new Duck();
+        bird.Voice();
+        duck.Voice();
     }
 }

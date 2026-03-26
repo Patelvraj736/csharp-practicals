@@ -1,7 +1,5 @@
-﻿namespace InheritanceDemo.Models
+﻿namespace InheritanceDemo.Models;
+public class Sponsor
 {
-    public class Sponsor
-    {
-        protected string owner = "Rakuteen";
-    }
+    protected string owner = "Rakuteen";
 }

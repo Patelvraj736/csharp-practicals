@@ -1,17 +1,13 @@
 ﻿using ConsoleApplication.Models;
 
-namespace ConsoleApplication
+namespace ConsoleApplication;
+
+class Program
 {
-    class Program
+    static void Main()
     {
-        static void Main()
-        {
-
-            CustomerAccount customer = new CustomerAccount(9558682784, "Vraj");
-            customer.BankName = "SBI";
-
-            customer.PrintInfo();
-        }
+        CustomerAccount customer = new CustomerAccount(9558682784, "Vraj");
+        customer.BankName = "SBI";
+        customer.PrintInfo();
     }
-
 }

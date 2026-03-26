@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\vraj.patel\\source\\repos\\Practical1\\DebuggingApplication\\DebuggingApplication\\DebuggingApplication.csproj": {}
+    "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical1\\DebuggingApplication\\DebuggingApplication\\DebuggingApplication.csproj": {}
   },
   "projects": {
-    "C:\\Users\\vraj.patel\\source\\repos\\Practical1\\DebuggingApplication\\DebuggingApplication\\DebuggingApplication.csproj": {
+    "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical1\\DebuggingApplication\\DebuggingApplication\\DebuggingApplication.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\vraj.patel\\source\\repos\\Practical1\\DebuggingApplication\\DebuggingApplication\\DebuggingApplication.csproj",
+        "projectUniqueName": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical1\\DebuggingApplication\\DebuggingApplication\\DebuggingApplication.csproj",
         "projectName": "DebuggingApplication",
-        "projectPath": "C:\\Users\\vraj.patel\\source\\repos\\Practical1\\DebuggingApplication\\DebuggingApplication\\DebuggingApplication.csproj",
+        "projectPath": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical1\\DebuggingApplication\\DebuggingApplication\\DebuggingApplication.csproj",
         "packagesPath": "C:\\Users\\vraj.patel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\vraj.patel\\source\\repos\\Practical1\\DebuggingApplication\\DebuggingApplication\\obj\\",
+        "outputPath": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical1\\DebuggingApplication\\DebuggingApplication\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

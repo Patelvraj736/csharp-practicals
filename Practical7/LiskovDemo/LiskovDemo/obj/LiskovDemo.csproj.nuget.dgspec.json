@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\vraj.patel\\source\\repos\\Practical7\\LiskovDemo\\LiskovDemo\\LiskovDemo.csproj": {}
+    "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical7\\LiskovDemo\\LiskovDemo\\LiskovDemo.csproj": {}
   },
   "projects": {
-    "C:\\Users\\vraj.patel\\source\\repos\\Practical7\\LiskovDemo\\LiskovDemo\\LiskovDemo.csproj": {
+    "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical7\\LiskovDemo\\LiskovDemo\\LiskovDemo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\vraj.patel\\source\\repos\\Practical7\\LiskovDemo\\LiskovDemo\\LiskovDemo.csproj",
+        "projectUniqueName": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical7\\LiskovDemo\\LiskovDemo\\LiskovDemo.csproj",
         "projectName": "LiskovDemo",
-        "projectPath": "C:\\Users\\vraj.patel\\source\\repos\\Practical7\\LiskovDemo\\LiskovDemo\\LiskovDemo.csproj",
+        "projectPath": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical7\\LiskovDemo\\LiskovDemo\\LiskovDemo.csproj",
         "packagesPath": "C:\\Users\\vraj.patel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\vraj.patel\\source\\repos\\Practical7\\LiskovDemo\\LiskovDemo\\obj\\",
+        "outputPath": "C:\\Users\\vraj.patel\\source\\repos\\Practicals\\Practical7\\LiskovDemo\\LiskovDemo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

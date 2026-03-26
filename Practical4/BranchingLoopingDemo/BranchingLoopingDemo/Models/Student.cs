@@ -1,20 +1,22 @@
-﻿namespace BranchingLoopingDemo.Models
+﻿namespace BranchingLoopingDemo.Models;
+public class Student
 {
-   public class Student
-{
-    public string name;
+    public string? name;
     public decimal[] marks = new decimal[5];
     public static decimal AverageMarks;
+
     public decimal CalculateAveragemarks()
     {
         decimal sum = 0;
-        foreach(decimal num in marks)
+        foreach (decimal num in marks)
         {
             sum += num;
         }
         AverageMarks = sum / marks.Length;
         return AverageMarks;
     }
+
+    //used switch expression
     public string CalculateGrade(decimal marks)
     {
         return marks switch
@@ -29,6 +31,7 @@
     public decimal MinMarks()
     {
         decimal min = marks[0];
+
         foreach (decimal mark in marks)
         {
             if (mark < min)
@@ -40,6 +43,7 @@
     public decimal MaxMarks()
     {
         decimal max = marks[0];
+
         foreach (decimal mark in marks)
         {
             if (mark > max)
@@ -47,6 +51,4 @@
         }
         return max;
     }
-
-}
 }

@@ -1,17 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace EventsDemo.Subscribers;
 
-namespace EventsDemo.Subscribers
+public class Subscriber
 {
-    public class Subscriber
+    /// <summary>
+    /// acknowledge on process complete
+    /// </summary>
+    public void OnProcessCompleted()
     {
-        /// <summary>
-        /// acknowledge on process complete
-        /// </summary>
-        public void OnProcessCompleted()
-        {
-            Console.WriteLine("Method Invoked");
-        }
+        Console.WriteLine("Method Invoked");
     }
 }

@@ -1,13 +1,9 @@
 ﻿using InterfaceSegregationDemo.Models;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
-namespace InterfaceSegregationDemo.Interfaces
+namespace InterfaceSegregationDemo.Interfaces;
+
+public interface IAddRemove
 {
-    public interface IAddRemove
-    {
-        void AddBook(Book book);
-        void RemoveBook(string bookId);
-    }
+    void AddBook(Book book);
+    void RemoveBook(string bookId);
 }

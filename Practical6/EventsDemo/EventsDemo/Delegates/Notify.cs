@@ -1,5 +1,3 @@
-﻿
-namespace EventsDemo.Delegates
-{
-    public delegate void Notify();
-}
+﻿namespace EventsDemo.Delegates;
+
+public delegate void Notify();
