@@ -1,5 +1,4 @@
-﻿
-namespace BankingSystem.Models;
+﻿namespace BankingSystem.Models;
 
 public class AccountDetail
 {

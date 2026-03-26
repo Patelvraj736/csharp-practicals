@@ -1,6 +1,4 @@
-﻿using BankingSystem.Models;
-
-namespace BankingSystem.Accounts;
+﻿namespace BankingSystem.Accounts;
 
 public sealed class FixedDepositAccount : Account
 {

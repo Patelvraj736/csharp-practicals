@@ -1,6 +1,4 @@
-﻿using OpenCloseDemo.Interfaces;
-
-namespace OpenCloseDemo.Discounts;
+﻿namespace OpenCloseDemo.Discounts;
 
 public class Premium : IDiscount
 {

@@ -1,0 +1,3 @@
+﻿global using InterfaceSegregationDemo.Models;
+global using InterfaceSegregationDemo.Interfaces;
+global using InterfaceSegregationDemo.UserType;

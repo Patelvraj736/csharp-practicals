@@ -1,5 +1,4 @@
 ﻿namespace Calculator.Services;
-
 public class Division
 {
     /// <summary>

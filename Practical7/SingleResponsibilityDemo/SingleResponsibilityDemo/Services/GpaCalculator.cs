@@ -1,6 +1,4 @@
-﻿using SingleResponsibilityDemo.Models;
-
-namespace SingleResponsibilityDemo.Services;
+﻿namespace SingleResponsibilityDemo.Services;
 
 public class GpaCalculator
 {

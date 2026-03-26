@@ -1,7 +1,4 @@
-﻿using EventsDemo.Services;
-using EventsDemo.Subscribers;
-
-namespace EventsDemo;
+﻿namespace EventsDemo;
 
 class Program
 {

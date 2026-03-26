@@ -1,7 +1,4 @@
-﻿using SingleResponsibilityDemo.Models;
-using SingleResponsibilityDemo.Services;
-
-namespace SingleResponsibilityDemo.Features;
+﻿namespace SingleResponsibilityDemo.Features;
 
 public class Transcript
 {

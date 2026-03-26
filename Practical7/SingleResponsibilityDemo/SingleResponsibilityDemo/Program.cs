@@ -1,8 +1,4 @@
-﻿using SingleResponsibilityDemo.Features;
-using SingleResponsibilityDemo.Models;
-using SingleResponsibilityDemo.Services;
-
-namespace SingleResponsibilityDemo;
+﻿namespace SingleResponsibilityDemo;
 
 public class Program
 {

@@ -1,6 +1,4 @@
-﻿using EventsDemo.Delegates;
-
-namespace EventsDemo.Services;
+﻿namespace EventsDemo.Services;
 
 public class ProcessBusinessLogic
 {

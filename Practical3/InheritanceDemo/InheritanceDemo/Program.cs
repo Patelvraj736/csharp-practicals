@@ -1,6 +1,4 @@
-﻿using InheritanceDemo.Models;
-
-namespace InheritanceDemo;
+﻿namespace InheritanceDemo;
 public class Program
 {
     static void Main()

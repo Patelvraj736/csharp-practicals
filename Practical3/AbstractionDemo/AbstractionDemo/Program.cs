@@ -1,6 +1,4 @@
-﻿using AbstractionDemo.Models;
-
-namespace AbstractionDemo;
+﻿namespace AbstractionDemo;
 public class Program
 {
     static void Main()

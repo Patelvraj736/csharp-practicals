@@ -1,7 +1,4 @@
-﻿using InterfaceSegregationDemo.Models;
-using InterfaceSegregationDemo.UserType;
-
-namespace InterfaceSegregation;
+﻿namespace InterfaceSegregation;
 
     class Program
     {

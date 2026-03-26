@@ -1,7 +1,4 @@
-﻿using BankingSystem.Accounts;
-using BankingSystem.interfaces;
-
-namespace BankingSystem.Services;
+﻿namespace BankingSystem.Services;
 public class Transaction : ITrans
 {
     #region

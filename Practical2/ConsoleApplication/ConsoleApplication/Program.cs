@@ -1,6 +1,4 @@
-﻿using ConsoleApplication.Models;
-
-namespace ConsoleApplication;
+﻿namespace ConsoleApplication;
 
 class Program
 {

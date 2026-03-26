@@ -1,6 +1,4 @@
-﻿using OpenCloseDemo.Discounts;
-using OpenCloseDemo.Services;
-namespace OpenCloseDemo;
+﻿namespace OpenCloseDemo;
 
 public class Program
 {

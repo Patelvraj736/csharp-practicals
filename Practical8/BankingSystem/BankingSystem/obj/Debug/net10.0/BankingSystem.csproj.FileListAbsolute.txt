@@ -12,3 +12,4 @@ C:\Users\vraj.patel\source\repos\Practicals\Practical8\BankingSystem\BankingSyst
 C:\Users\vraj.patel\source\repos\Practicals\Practical8\BankingSystem\BankingSystem\obj\Debug\net10.0\BankingSystem.pdb
 C:\Users\vraj.patel\source\repos\Practicals\Practical8\BankingSystem\BankingSystem\obj\Debug\net10.0\BankingSystem.genruntimeconfig.cache
 C:\Users\vraj.patel\source\repos\Practicals\Practical8\BankingSystem\BankingSystem\obj\Debug\net10.0\ref\BankingSystem.dll
+C:\Users\vraj.patel\source\repos\Practicals\Practical8\BankingSystem\BankingSystem\obj\Debug\net10.0\BankingSystem.sourcelink.json

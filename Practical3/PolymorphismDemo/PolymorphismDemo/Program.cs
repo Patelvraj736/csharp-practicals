@@ -1,6 +1,4 @@
-﻿using PolymorphismDemo.Models;
-
-namespace PolymorphismDemo;
+﻿namespace PolymorphismDemo;
 public class Program
 {
     static void Main()

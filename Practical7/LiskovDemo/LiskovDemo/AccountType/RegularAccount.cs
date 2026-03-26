@@ -1,6 +1,4 @@
-﻿using LiskovDemo.AbstractClass;
-
-namespace LiskovDemo.AccountType;
+﻿namespace LiskovDemo.AccountType;
 
 public class RegularAccount : Bank
 {

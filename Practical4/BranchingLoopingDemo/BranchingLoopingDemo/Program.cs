@@ -1,7 +1,4 @@
-﻿using BranchingLoopingDemo.Enums;
-using BranchingLoopingDemo.Models;
-
-namespace BranchingLoopingDemo;
+﻿namespace BranchingLoopingDemo;
 public class Program
 {
     static void Main()

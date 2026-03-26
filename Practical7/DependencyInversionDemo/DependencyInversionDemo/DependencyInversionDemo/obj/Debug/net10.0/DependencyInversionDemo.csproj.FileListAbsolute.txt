@@ -1,0 +1,15 @@
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\bin\Debug\net10.0\DependencyInversionDemo.exe
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\bin\Debug\net10.0\DependencyInversionDemo.deps.json
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\bin\Debug\net10.0\DependencyInversionDemo.runtimeconfig.json
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\bin\Debug\net10.0\DependencyInversionDemo.dll
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\bin\Debug\net10.0\DependencyInversionDemo.pdb
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\DependencyInversionDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\DependencyInversionDemo.AssemblyInfoInputs.cache
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\DependencyInversionDemo.AssemblyInfo.cs
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\DependencyInversionDemo.csproj.CoreCompileInputs.cache
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\DependencyInversionDemo.sourcelink.json
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\DependencyInversionDemo.dll
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\refint\DependencyInversionDemo.dll
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\DependencyInversionDemo.pdb
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\DependencyInversionDemo.genruntimeconfig.cache
+C:\Users\vraj.patel\source\repos\Practicals\Practical7\DependencyInversionDemo\DependencyInversionDemo\DependencyInversionDemo\obj\Debug\net10.0\ref\DependencyInversionDemo.dll

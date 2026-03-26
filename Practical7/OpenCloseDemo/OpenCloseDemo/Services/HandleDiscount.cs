@@ -1,6 +1,4 @@
-﻿using OpenCloseDemo.Interfaces;
-
-namespace OpenCloseDemo.Services;
+﻿namespace OpenCloseDemo.Services;
 
 public class HandleDiscount
 {

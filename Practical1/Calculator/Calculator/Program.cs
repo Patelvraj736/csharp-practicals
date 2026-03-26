@@ -1,5 +1,4 @@
-﻿using Calculator.Services;
-namespace Calculator;
+﻿namespace Calculator;
 
 class Program
 {

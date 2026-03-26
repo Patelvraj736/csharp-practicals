@@ -1,8 +1,4 @@
-﻿using BankingSystem.Accounts;
-using BankingSystem.Models;
-using BankingSystem.Services;
-
-namespace BankingSystem;
+﻿namespace BankingSystem;
 
 public class Program
 {

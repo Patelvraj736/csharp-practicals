@@ -1,6 +1,4 @@
-﻿using InterfaceSegregationDemo.Interfaces;
-
-namespace InterfaceSegregationDemo.UserType;
+﻿namespace InterfaceSegregationDemo.UserType;
 
 public class Member : IBorrowReturn, ISearch
 {

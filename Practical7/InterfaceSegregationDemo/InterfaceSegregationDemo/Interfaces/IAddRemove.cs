@@ -1,6 +1,4 @@
-﻿using InterfaceSegregationDemo.Models;
-
-namespace InterfaceSegregationDemo.Interfaces;
+﻿namespace InterfaceSegregationDemo.Interfaces;
 
 public interface IAddRemove
 {

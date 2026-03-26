@@ -1,6 +1,4 @@
-﻿using BankingSystem.Accounts;
-
-namespace BankingSystem.interfaces;
+﻿namespace BankingSystem.interfaces;
 
 public interface ITrans
 {

@@ -1,7 +1,4 @@
-﻿using InterfaceSegregationDemo.Interfaces;
-using InterfaceSegregationDemo.Models;
-
-namespace InterfaceSegregationDemo.UserType;
+﻿namespace InterfaceSegregationDemo.UserType;
 
 public class Librarian : IBorrowReturn, ISearch, IAddRemove
 {
